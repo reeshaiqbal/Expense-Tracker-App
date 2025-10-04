@@ -1,0 +1,59 @@
+.EF {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px 25px;
+  background-color: #f8f9fa;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.EF form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.EF label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.EF input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 16px;
+  transition: 0.2s ease-in-out;
+}
+
+.EF input:focus {
+  border-color: #5e9eff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(94, 158, 255, 0.4);
+}
+
+.EF button {
+  margin-top: 10px;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  background-color: #5e9eff;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.EF button:hover {
+  background-color: #417dff;
+}
+
+.EF.invalid input{
+  background-color: red;
+}
+
+.EF.invalid label{
+  color: red;
+}
